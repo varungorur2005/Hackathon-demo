@@ -10,11 +10,23 @@ export function Navbar({ userName = 'User', avatarUrl }) {
         <button className="mr-2 p-1 rounded hover:bg-gray-100 focus:outline-none">
           <svg width="22" height="22" fill="none" viewBox="0 0 24 24" className="text-gray-500"><rect y="5" width="24" height="2" rx="1" fill="currentColor"/><rect y="11" width="24" height="2" rx="1" fill="currentColor"/><rect y="17" width="24" height="2" rx="1" fill="currentColor"/></svg>
         </button>
-        {/* App logo */}
-        <span className="w-8 h-8 bg-gradient-to-tr from-indigo-200 to-indigo-400 rounded-lg flex items-center justify-center">
-          <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#E0E7FF"/><path d="M7 12h10M12 7v10" stroke="#6366f1" strokeWidth="2" strokeLinecap="round"/></svg>
-        </span>
-        <span className="font-semibold text-[20px] leading-tight text-gray-900 tracking-tight" style={{fontFamily:'Segoe UI, Arial, sans-serif'}}>Microsoft Viva Insights</span>
+        {/* Company logo from web */}
+        <img 
+          src="https://img.icons8.com/fluency/32/000000/analytics.png" 
+          alt="Analytics Dashboard Logo" 
+          className="w-8 h-8 rounded-lg"
+          onError={(e) => {
+            // Fallback to a simple SVG if the image fails to load
+            e.target.style.display = 'none';
+            e.target.nextSibling.style.display = 'flex';
+          }}
+        />
+        <div className="w-8 h-8 bg-gradient-to-tr from-blue-500 to-blue-600 rounded-lg flex items-center justify-center" style={{display: 'none'}}>
+          <svg width="20" height="20" fill="white" viewBox="0 0 24 24">
+            <path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v4h8V3h-8z"/>
+          </svg>
+        </div>
+        <span className="font-semibold text-[20px] leading-tight text-gray-900 tracking-tight" style={{fontFamily:'Segoe UI, Arial, sans-serif'}}>Analytics Dashboard</span>
       </div>
       <div className="flex items-center gap-6">
         <span className="text-xs text-gray-600 font-medium flex items-center gap-1">

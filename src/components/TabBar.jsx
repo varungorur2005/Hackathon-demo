@@ -17,7 +17,7 @@ export function TabBar({ onTabChange, activeTab = 0 }) {
           key={tab.label}
           className={`flex items-center gap-2 px-4 py-2 rounded-full text-[15px] font-semibold transition border shadow-sm
             ${activeTab === idx
-              ? 'bg-indigo-600 text-white border-indigo-600 shadow-md'
+              ? 'bg-[#B8BDEF] text-gray-800 border-[#B8BDEF] shadow-md'
               : 'bg-white text-gray-700 border-gray-200 hover:bg-gray-100'}
           `}
           onClick={() => onTabChange && onTabChange(idx)}
@@ -39,7 +39,7 @@ export function TabBar({ onTabChange, activeTab = 0 }) {
           )}
         </button>
       ))}
-      <button className="ml-2 px-3 py-2 rounded-full bg-indigo-600 text-white text-[18px] font-bold shadow hover:bg-indigo-700 transition flex items-center justify-center" aria-label="Add new report">
+      <button className="ml-2 px-3 py-2 rounded-full bg-[#B8BDEF] text-gray-800 text-[18px] font-bold shadow hover:bg-[#A5A9E8] transition flex items-center justify-center" aria-label="Add new report">
         <svg width="20" height="20" fill="none" viewBox="0 0 20 20"><rect x="9" y="4" width="2" height="12" rx="1" fill="currentColor"/><rect x="4" y="9" width="12" height="2" rx="1" fill="currentColor"/></svg>
       </button>
     </div>
